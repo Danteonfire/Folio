@@ -1,8 +1,8 @@
 // Folio service worker: caches the app so it opens instantly and works offline.
 // Organisation logos (images from other websites) are cached the first time they load,
 // so they also show offline.
-// When you upload a new index.html, change CACHE to folio-v4, folio-v4, ...
-const CACHE = 'folio-v4';
+// When you upload a new index.html, change CACHE to folio-v8, folio-v4, ...
+const CACHE = 'folio-v8';
 const LOGOS = 'folio-logos';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
